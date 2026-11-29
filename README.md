@@ -276,11 +276,11 @@ Hobby:        collecting gadgets & knowledge
 <div align="center">
 
 <!-- TECH-TIP-START -->
-> 💡 **Daily DevOps Tip** `November 28, 2026`
+> 💡 **Daily DevOps Tip** `November 29, 2026`
 >
-> In Terraform, always run `terraform plan` and review the diff before `terraform apply`. Automation without review in production IaC is a recipe for disaster.
+> AWS IAM: Apply the principle of least privilege. Never use the root account for daily tasks — create IAM roles with scoped permissions and rotate access keys regularly.
 >
-> 📖 *Quote of the day:* "Success is an iceberg." — *Unknown*
+> 📖 *Quote of the day:* "A good character is the best tombstone. Carve your name on hearts, not on marble." — *Charles Spurgeon*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
