@@ -276,11 +276,11 @@ Hobby:        collecting gadgets & knowledge
 <div align="center">
 
 <!-- TECH-TIP-START -->
-> 💡 **Daily DevOps Tip** `November 30, 2026`
+> 💡 **Daily DevOps Tip** `December 02, 2026`
 >
-> Use `docker compose` for local dev environments that mirror production. Define services, networks, and volumes declaratively so the entire stack spins up with one command.
+> Set up `pre-commit` hooks in your repos to auto-lint, format, and run security scans before every commit. Catch issues locally before they ever hit CI.
 >
-> 📖 *Quote of the day:* "Failure will never overtake me if my determination to succeed is strong enough." — *Og Mandino*
+> 📖 *Quote of the day:* "People rarely succeed unless they have fun in what they are doing." — *Dale Carnegie*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
