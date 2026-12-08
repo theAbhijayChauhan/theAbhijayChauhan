@@ -276,11 +276,11 @@ Hobby:        collecting gadgets & knowledge
 <div align="center">
 
 <!-- TECH-TIP-START -->
-> 💡 **Daily DevOps Tip** `December 07, 2026`
+> 💡 **Daily DevOps Tip** `December 08, 2026`
 >
-> Monitor your Kubernetes cluster with resource quotas at the namespace level. It prevents any single team or app from consuming all cluster resources.
+> Use `bash -euo pipefail` at the top of every shell script in CI. `-e` exits on error, `-u` errors on unset vars, `-o pipefail` catches failures in piped commands.
 >
-> 📖 *Quote of the day:* "Be kind whenever possible. It is always possible." — *Dalai Lama*
+> 📖 *Quote of the day:* "People acting together as a group can accomplish things which no individual acting alone could ever hope to bring about." — *Franklin D. Roosevelt*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
