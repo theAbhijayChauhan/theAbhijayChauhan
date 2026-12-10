@@ -276,11 +276,11 @@ Hobby:        collecting gadgets & knowledge
 <div align="center">
 
 <!-- TECH-TIP-START -->
-> 💡 **Daily DevOps Tip** `December 09, 2026`
+> 💡 **Daily DevOps Tip** `December 10, 2026`
 >
-> Blue-green deployments eliminate downtime: run two identical environments, switch traffic instantly between them, and keep the old one as an instant rollback.
+> Always use `.dockerignore` in your Docker builds. Excluding `node_modules`, `.git`, and test files can reduce build context size by 90% and dramatically speed up builds.
 >
-> 📖 *Quote of the day:* "It isn't what you have or who you are or where you are or what you are doing that makes you happy or unhappy. It is what you think about it." — *Dale Carnegie*
+> 📖 *Quote of the day:* "I would rather be hated for who I am than loved for who I'm not." — *Wayne Dyer*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
