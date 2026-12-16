@@ -280,7 +280,7 @@ Hobby:        collecting gadgets & knowledge
 >
 > Always version-control your Terraform state configurations. Use remote backends like AWS S3 + DynamoDB for state locking — it prevents race conditions in team environments.
 >
-> 📖 *Quote of the day:* "You're always free to change your mind and choose a different future, or a different past." — *Richard Bach*
+> 📖 *Quote of the day:* "When people are free to do as they please, they usually imitate each other." — *Eric Hoffer*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
