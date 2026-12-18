@@ -276,11 +276,11 @@ Hobby:        collecting gadgets & knowledge
 <div align="center">
 
 <!-- TECH-TIP-START -->
-> 💡 **Daily DevOps Tip** `December 17, 2026`
+> 💡 **Daily DevOps Tip** `December 18, 2026`
 >
-> Use multi-stage Docker builds to keep your final images lean. Only copy the compiled artifact, not the full build toolchain — slashes image size by 60–80%.
+> In Kubernetes, set resource `requests` and `limits` for every container. Without them, a single runaway pod can starve the entire node and cause cascading failures.
 >
-> 📖 *Quote of the day:* "You can have results or excuses, but not both." — *Arnold Schwarzenegger*
+> 📖 *Quote of the day:* "Trying to define yourself is like trying to bite your own teeth." — *Zen Proverb*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
