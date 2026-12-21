@@ -276,11 +276,11 @@ Hobby:        collecting gadgets & knowledge
 <div align="center">
 
 <!-- TECH-TIP-START -->
-> 💡 **Daily DevOps Tip** `December 20, 2026`
+> 💡 **Daily DevOps Tip** `December 21, 2026`
 >
-> Always pin your Docker base images to a specific digest (`sha256:...`), not just a tag. Tags are mutable; digests are immutable — critical for reproducible builds.
+> Use `kubectl rollout undo` to instantly revert a bad deployment. Pair it with `--to-revision=N` to jump back to any specific historical version.
 >
-> 📖 *Quote of the day:* "Judge your success by what you had to give up in order to get it." — *Dalai Lama*
+> 📖 *Quote of the day:* "What a book a devil's chaplain might write on the clumsy, wasteful, blundering, low, and horribly cruel work of nature!" — *Charles Darwin*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
