@@ -276,11 +276,11 @@ Hobby:        collecting gadgets & knowledge
 <div align="center">
 
 <!-- TECH-TIP-START -->
-> 💡 **Daily DevOps Tip** `December 31, 2026`
+> 💡 **Daily DevOps Tip** `January 01, 2027`
 >
-> Python virtual environments (`venv`) should always be excluded from Docker images. Use multi-stage builds and install directly into the final image layer.
+> Use multi-stage Docker builds to keep your final images lean. Only copy the compiled artifact, not the full build toolchain — slashes image size by 60–80%.
 >
-> 📖 *Quote of the day:* "Our attitude toward life determines life's attitude towards us." — *Earl Nightingale*
+> 📖 *Quote of the day:* "If you don't break your ropes while you're alive, do you think ghosts will do it after?" — *Kabir*
 <!-- TECH-TIP-END -->
 
 <img src="https://img.shields.io/badge/Auto--Updated-Daily%20via%20GitHub%20Actions-8A2BE2?style=for-the-badge&amp;labelColor=0D1117" />
